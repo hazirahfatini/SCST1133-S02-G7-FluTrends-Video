@@ -1,4 +1,4 @@
-# Assignment 2: Google Flu Trends — SCST1133
+# Google Flu Trends — SCST1133
 
 - **Course:** SCST1133 Data Engineering Ecosystem (Section 02, UTM)
 - **Student:** Nur Hazirah Fatini Binti Rashid (A26CS0297)
